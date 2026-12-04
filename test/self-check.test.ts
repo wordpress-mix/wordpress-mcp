@@ -15,7 +15,7 @@ import { registerTaxonomyTools } from '../src/tools/taxonomy.tools.js';
 
 test('Cấu hình mặc định của WordPress MCP Server', () => {
   assert.equal(config.serverName, 'wordpress-mcp-nodejs');
-  assert.equal(config.serverVersion, '1.4.0');
+  assert.equal(config.serverVersion, '1.4.1');
   assert.ok(config.wpUrl.length > 0);
 });
 
