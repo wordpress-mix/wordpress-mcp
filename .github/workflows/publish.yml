@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      id-token: write   # Cần cho npm provenance (sigstore)
+      id-token: write   # Cần cho npm provenance (sigstore) — bỏ khi tắt provenance
 
     steps:
       - name: Checkout repository
@@ -47,6 +47,6 @@ jobs:
           echo "Phiên bản $PACKAGE_VERSION sẵn sàng phát hành"
 
       - name: Publish lên NPM
-        run: npm publish --access public --provenance
+        run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
